@@ -44,3 +44,4 @@ sns.boxplot(data=df[['ENTC','CSE','CIVIL']])
 plt.title('Score Distribution by DEPARTMENT')
 plt.ylabel('Score')
 plt.show()
+

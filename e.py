@@ -40,3 +40,4 @@ print("Mean Squred Error :",mse)
 # Show prediction vs actual
 print("\nPredicted Math scores:", y_pred)
 print("Actual Math scores:", y_test.values)
+
